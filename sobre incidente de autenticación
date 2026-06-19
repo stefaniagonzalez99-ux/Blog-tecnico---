@@ -1,0 +1,31 @@
+# Mi Blog Técnico
+
+## Contexto
+
+Durante la operación de una aplicación móvil para socios de un gimnasio, se produjo un incidente relacionado con el inicio de sesión de los usuarios. El problema ocurrió en un horario de alta demanda, cuando una gran cantidad de socios intentó acceder simultáneamente a la plataforma para consultar rutinas, reservar clases y gestionar sus actividades.
+
+## Problema
+
+Los usuarios no podían iniciar sesión a pesar de ingresar correctamente sus credenciales. Tras la investigación, se identificó que el servicio de autenticación había alcanzado su límite de usuarios concurrentes, provocando errores en la validación de accesos legítimos.
+
+## Acciones
+
+Se recopilaron reportes de usuarios afectados, se analizaron los registros del sistema y se aplicó la técnica de los 5 Porqués para identificar la causa raíz del incidente.
+
+Como resultado, se definieron acciones de mejora orientadas a aumentar la capacidad del servicio de autenticación, incorporar pruebas de carga periódicas, implementar monitoreo continuo y planificar mecanismos de escalado automático para responder a futuros picos de demanda.
+
+## Aprendizajes
+
+Este incidente permitió comprender la importancia de dimensionar adecuadamente la infraestructura según el crecimiento de usuarios, realizar pruebas de estrés de manera periódica y mantener mecanismos de monitoreo que permitan detectar riesgos antes de que afecten la experiencia de los usuarios.
+
+También reforzó la importancia de documentar incidentes y compartir aprendizajes para impulsar la mejora continua del sistema.
+
+## Evidencia de Control de Versiones
+
+Los cambios realizados durante el análisis, documentación y mejora del sistema pueden visualizarse a través del historial de commits, ramas y pull requests disponibles en este repositorio.
+
+## Reflexión sobre Feedback Radicalmente Sincero
+
+Durante el proceso se promovió una comunicación clara, directa y respetuosa. El equipo evitó buscar responsables y se enfocó en comprender los hechos, analizar la evidencia disponible y proponer mejoras concretas.
+
+Este enfoque permitió identificar la causa raíz con mayor rapidez, fortalecer la colaboración entre los integrantes del equipo y convertir el incidente en una oportunidad de aprendizaje y mejora continua.
